@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# YOLOv8 weights (too large for GitHub)
+*.pt
+*.pth
+runs/
+
+# Node
+node_modules/
+frontend/build/
+frontend/dist/
+
+# Videos / uploads (never push these)
+*.mp4
+*.avi
+*.mov
+*.mkv
+uploads/
+results/
+
+# AWS credentials (NEVER push this)
+.aws/
+credentials
